@@ -1,0 +1,11 @@
+{
+    "trunk": {
+        "name": "My outbound trunk",
+        "address": "livekit-twilio-outbound-trunk.pstn.twilio.com",
+        "numbers": [
+            "+18548555394"
+        ],
+        "auth_username": "fettle",
+        "auth_password": "Fettledevops#321!"
+    }
+}
